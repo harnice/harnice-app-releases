@@ -1,5 +1,17 @@
 # Harnice application releases are found here.
 
+## [v0.12.4](https://github.com/harnice/harnice-app-releases/releases/tag/v0.12.4)
+
+## What's Changed
+* 1593 dragging segments by square should break into existing segment by @kenyonshutt in https://github.com/harnice/Harnice/pull/1598
+* Node source of truth is a dropdown; builds cannot overwrite GUI nodes (#1597) by @kenyonshutt in https://github.com/harnice/Harnice/pull/1599
+* Open released revisions read-only instead of refusing them (#1596) by @kenyonshutt in https://github.com/harnice/Harnice/pull/1601
+* Export CSV saves through a Save As dialog in the app window (#1590) by @kenyonshutt in https://github.com/harnice/Harnice/pull/1603
+* Sidebar bars end their drag when the mouse is released anywhere (#1587) by @kenyonshutt in https://github.com/harnice/Harnice/pull/1604
+
+
+**Full Changelog**: https://github.com/harnice/Harnice/compare/v0.12.3...v0.12.4
+
 ## [v0.12.3](https://github.com/harnice/harnice-app-releases/releases/tag/v0.12.3)
 
 ## What's Changed
