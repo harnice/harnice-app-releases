@@ -1,5 +1,16 @@
 # Harnice application releases are found here.
 
+## [v0.12.5](https://github.com/harnice/harnice-app-releases/releases/tag/v0.12.5)
+
+## What's Changed
+* Harness refdes lives on its segments, not on refdes markers (#1578) by @kenyonshutt in https://github.com/harnice/Harnice/pull/1605
+* swapped connector flip axis by @kenyonshutt in https://github.com/harnice/Harnice/pull/1609
+* Diff against another rev lists the part's other revs (#1606) by @kenyonshutt in https://github.com/harnice/Harnice/pull/1610
+* Open or create a project on an existing branch into a worktree (#1607) by @kenyonshutt in https://github.com/harnice/Harnice/pull/1611
+
+
+**Full Changelog**: https://github.com/harnice/Harnice/compare/v0.12.4...v0.12.5
+
 ## [v0.12.4](https://github.com/harnice/harnice-app-releases/releases/tag/v0.12.4)
 
 ## What's Changed
