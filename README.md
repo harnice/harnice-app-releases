@@ -1,5 +1,15 @@
 # Harnice application releases are found here.
 
+## [v0.12.6](https://github.com/harnice/harnice-app-releases/releases/tag/v0.12.6)
+
+## What's Changed
+* Pick the repository in the existing-branch worktree chooser by @kenyonshutt in https://github.com/harnice/Harnice/pull/1612
+* Group drag carries selected harness lines with devices (#1594) by @kenyonshutt in https://github.com/harnice/Harnice/pull/1613
+* Diff report PDF from the diff mode button (#1595) by @kenyonshutt in https://github.com/harnice/Harnice/pull/1615
+
+
+**Full Changelog**: https://github.com/harnice/Harnice/compare/v0.12.5...v0.12.6
+
 ## [v0.12.5](https://github.com/harnice/harnice-app-releases/releases/tag/v0.12.5)
 
 ## What's Changed
