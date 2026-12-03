@@ -1,5 +1,16 @@
 # Harnice application releases are found here.
 
+## [v0.12.7](https://github.com/harnice/harnice-app-releases/releases/tag/v0.12.7)
+
+## What's Changed
+* Fast drags for unconnected devices, and flags that stay on their connector (#1619) by @kenyonshutt in https://github.com/harnice/Harnice/pull/1620
+* Delete worktree can close the project (#1617) by @kenyonshutt in https://github.com/harnice/Harnice/pull/1621
+* Source of truth dropdown for device nodes and harness segments; device builds cannot overwrite GUI nodes (#1616) by @kenyonshutt in https://github.com/harnice/Harnice/pull/1622
+* Refresh placed symbols before the system build reads the block diagram (#1614) by @kenyonshutt in https://github.com/harnice/Harnice/pull/1623
+
+
+**Full Changelog**: https://github.com/harnice/Harnice/compare/v0.12.6...v0.12.7
+
 ## [v0.12.6](https://github.com/harnice/harnice-app-releases/releases/tag/v0.12.6)
 
 ## What's Changed
