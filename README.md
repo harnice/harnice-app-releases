@@ -1,5 +1,13 @@
 # Harnice application releases are found here.
 
+## [v0.12.8](https://github.com/harnice/harnice-app-releases/releases/tag/v0.12.8)
+
+## What's Changed
+* BOM bubbles on the physical model drawing by @kenyonshutt in https://github.com/harnice/Harnice/pull/1625
+
+
+**Full Changelog**: https://github.com/harnice/Harnice/compare/v0.12.7...v0.12.8
+
 ## [v0.12.7](https://github.com/harnice/harnice-app-releases/releases/tag/v0.12.7)
 
 ## What's Changed
