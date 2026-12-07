@@ -1,5 +1,17 @@
 # Harnice application releases are found here.
 
+## [v0.12.9](https://github.com/harnice/harnice-app-releases/releases/tag/v0.12.9)
+
+## What's Changed
+* Fetch all libraries at once, with a spinner by each Pull button (#1632) by @kenyonshutt in https://github.com/harnice/Harnice/pull/1637
+* Open a project from another branch into the main folder; worktree options for harness positions (#1627) by @kenyonshutt in https://github.com/harnice/Harnice/pull/1629
+* Packages page: install Python packages into the app, and use your own package folders (#1636) by @kenyonshutt in https://github.com/harnice/Harnice/pull/1638
+* Instance library diffs update live; switch to show or hide them (#1635) by @kenyonshutt in https://github.com/harnice/Harnice/pull/1639
+* Draw part output csys from attributes.json in the drawing viewer, with diff and live updates (#1631) by @kenyonshutt in https://github.com/harnice/Harnice/pull/1641
+
+
+**Full Changelog**: https://github.com/harnice/Harnice/compare/v0.12.8...v0.12.9
+
 ## [v0.12.8](https://github.com/harnice/harnice-app-releases/releases/tag/v0.12.8)
 
 ## What's Changed
