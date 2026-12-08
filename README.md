@@ -1,5 +1,15 @@
 # Harnice application releases are found here.
 
+## [v0.12.10](https://github.com/harnice/harnice-app-releases/releases/tag/v0.12.10)
+
+## What's Changed
+* Default harness build adds ferrules to flying leads after cables, sized by AWG (#1633) by @kenyonshutt in https://github.com/harnice/Harnice/pull/1642
+* Commit in a sparse worktree: retry git add with --sparse (#1645) by @kenyonshutt in https://github.com/harnice/Harnice/pull/1646
+* Windows app: fix Packages page installs (#1643) by @kenyonshutt in https://github.com/harnice/Harnice/pull/1644
+
+
+**Full Changelog**: https://github.com/harnice/Harnice/compare/v0.12.9...v0.12.10
+
 ## [v0.12.9](https://github.com/harnice/harnice-app-releases/releases/tag/v0.12.9)
 
 ## What's Changed
