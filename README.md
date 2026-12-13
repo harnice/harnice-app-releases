@@ -1,5 +1,19 @@
 # Harnice application releases are found here.
 
+## [v0.13.1](https://github.com/harnice/harnice-app-releases/releases/tag/v0.13.1)
+
+# Big changes
+* major updates to the trace overlay generation and manipulation process. You can now make much more complicated and detailed maps of your block diagram. 
+## What's Changed
+* PDF pages keep their drawings when renamed or reordered (#1618) by @kenyonshutt in https://github.com/harnice/Harnice/pull/1650
+* Right-click Open: open in a new window or another open window (#1653) by @kenyonshutt in https://github.com/harnice/Harnice/pull/1654
+* Diff report: only in diff mode, only for the open project (#1649) by @kenyonshutt in https://github.com/harnice/Harnice/pull/1655
+* Part families: look at pictures first, two Python files, part_drawing + cad solids by @kenyonshutt in https://github.com/harnice/Harnice/pull/1656
+* Trace overlays from build instructions, View dropdown, and 8pt/4pt text sizes by @kenyonshutt in https://github.com/harnice/Harnice/pull/1602
+
+
+**Full Changelog**: https://github.com/harnice/Harnice/compare/0.12.11...v0.13.1
+
 ## [v0.12.10](https://github.com/harnice/harnice-app-releases/releases/tag/v0.12.10)
 
 ## What's Changed
