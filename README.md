@@ -1,5 +1,13 @@
 # Harnice application releases are found here.
 
+## [v0.13.2](https://github.com/harnice/harnice-app-releases/releases/tag/v0.13.2)
+
+## What's Changed
+* 1660 issues to test with trace overlays by @kenyonshutt in https://github.com/harnice/Harnice/pull/1661
+
+
+**Full Changelog**: https://github.com/harnice/Harnice/compare/v0.13.1...v0.13.2
+
 ## [v0.13.1](https://github.com/harnice/harnice-app-releases/releases/tag/v0.13.1)
 
 # Big changes
