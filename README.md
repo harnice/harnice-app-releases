@@ -1,5 +1,14 @@
 # Harnice application releases are found here.
 
+## [v0.13.3](https://github.com/harnice/harnice-app-releases/releases/tag/v0.13.3)
+
+## What's Changed
+* Company defaults: edit the code directly, Harnice writes the rules (#1659) by @kenyonshutt in https://github.com/harnice/Harnice/pull/1666
+* 1662 racks need u in image by @kenyonshutt in https://github.com/harnice/Harnice/pull/1667
+
+
+**Full Changelog**: https://github.com/harnice/Harnice/compare/v0.13.2...v0.13.3
+
 ## [v0.13.2](https://github.com/harnice/harnice-app-releases/releases/tag/v0.13.2)
 
 ## What's Changed
