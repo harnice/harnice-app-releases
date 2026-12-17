@@ -1,5 +1,19 @@
 # Harnice application releases are found here.
 
+## [v0.13.4](https://github.com/harnice/harnice-app-releases/releases/tag/v0.13.4)
+
+## What's Changed
+* Company defaults: git diff, reload from disk, undo by @kenyonshutt in https://github.com/harnice/Harnice/pull/1671
+* PDF export: drop unused masters, export pages in parallel (#1670) by @kenyonshutt in https://github.com/harnice/Harnice/pull/1675
+* libraries only push on tag by @kenyonshutt in https://github.com/harnice/Harnice/pull/1677
+* Log build timing to the app log (#1670) by @kenyonshutt in https://github.com/harnice/Harnice/pull/1676
+* Channel trace art follows the channel type direction (#1665) by @kenyonshutt in https://github.com/harnice/Harnice/pull/1678
+* PDF pages: restrict page names, clear errors for bad names and paths (#1680) by @kenyonshutt in https://github.com/harnice/Harnice/pull/1681
+* Show file dialogs from the app process in every window (#1673) by @kenyonshutt in https://github.com/harnice/Harnice/pull/1679
+
+
+**Full Changelog**: https://github.com/harnice/Harnice/compare/v0.13.3...v0.13.4
+
 ## [v0.13.3](https://github.com/harnice/harnice-app-releases/releases/tag/v0.13.3)
 
 ## What's Changed
