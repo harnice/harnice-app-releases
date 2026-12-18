@@ -1,5 +1,21 @@
 # Harnice application releases are found here.
 
+## [v0.15.5](https://github.com/harnice/harnice-app-releases/releases/tag/v0.15.5)
+
+## What's Changed
+* Draw untyped traces and name malformed channel types (#1684) by @kenyonshutt in https://github.com/harnice/Harnice/pull/1685
+* Ignore parts with no parent csys in formboards and harness STEP (#1686) by @kenyonshutt in https://github.com/harnice/Harnice/pull/1687
+* Undo works in the 3D available network (#1689) by @kenyonshutt in https://github.com/harnice/Harnice/pull/1691
+* Worktree dropdown: copies in any number of worktrees, shorter Windows paths (#1683) by @kenyonshutt in https://github.com/harnice/Harnice/pull/1690
+* Wrap long text in SVG tables (#1692) by @kenyonshutt in https://github.com/harnice/Harnice/pull/1693
+* 1688 cable layout macro needs its labels set back a bit by @kenyonshutt in https://github.com/harnice/Harnice/pull/1694
+* Start a new rev on the day it is made (#1695) by @kenyonshutt in https://github.com/harnice/Harnice/pull/1696
+* claude did some stuff to fix duplicated imaginary channels, reviewing… by @kenyonshutt in https://github.com/harnice/Harnice/pull/1674
+* Formboard linear_dimensions argument (#1652); harness segments gray; csys hint by @kenyonshutt in https://github.com/harnice/Harnice/pull/1657
+
+
+**Full Changelog**: https://github.com/harnice/Harnice/compare/v0.13.4...v0.15.5
+
 ## [v0.13.4](https://github.com/harnice/harnice-app-releases/releases/tag/v0.13.4)
 
 ## What's Changed
